@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "likec4/actions",
+    "synced_tag": "v1.89.0",
+    "synced_commit": "d36a6b8c87c1d540a3737302808755db435183b0",
+    "archived": false
+  }
+}
